@@ -1,0 +1,7 @@
+smogcast_serial
+*.o
+gmon.out
+__pycache__/
+*.pyc
+output/
+Dataset_Tier*/
